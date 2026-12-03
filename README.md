@@ -1,56 +1,212 @@
-# Hi there, I'm Adil Ansari! 👋
+<!--
+  Adil Ansari | GitHub Profile README
+  Website: https://adilansari.dev
+-->
 
-### ☁️ Cloud, DevOps & MLOps Engineer
-I am a passionate Cloud, DevOps & MLOps Engineer. I focus on automating infrastructure, building secure CI/CD, ML pipelines, making ML models production ready, and ensuring system observability.
+<div align="center">
 
-- 🔭 I’m currently working on **On-Prem Infra, Kubernetes and making sure systems with ~100% SLAs**
-- 📝 I write technical articles on [Dev.to](https://dev.to/adilansari)
-- 💬 Ask me about **AWS, Azure, Docker, K8s, Terraform, Python, Automation, DevOps, and MLOps**
-- 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/adilansari488/)
-
----
-
-### 🏆 Certifications
-I am a certified professional committed to continuous learning. Click the badges to verify.
-
-<p align="left">
-  <a href="https://www.credly.com/badges/0b10aa6a-c7b4-4258-aacf-c7d69da736ed/public_url" target="_blank">
-    <img src="https://img.shields.io/badge/AWS-Solutions_Architect_Associate-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white&color=FF9900" alt="AWS SAA" />
-  </a>
-  
-  <a href="https://rhtapps.redhat.com/verify?certId=230-271-777" target="_blank">
-    <img src="https://img.shields.io/badge/Red_Hat-Certified_System_Administrator_(RHCSA_v9)-EE0000?style=for-the-badge&logo=redhat&logoColor=white" alt="RHCSA" />
-  </a>
-</p>
-
----
-
-### 🛠️ Technical Arsenal
-
-| Category | Technologies |
-| :--- | :--- |
-| **☁️ Cloud Computing** | ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) |
-| **🐳 Containers & Orch** | ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) |
-| **🏗️ IaC & Config** | ![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white) ![Ansible](https://img.shields.io/badge/ansible-%23EE0000.svg?style=for-the-badge&logo=ansible&logoColor=white) |
-| **🔄 CI/CD & DevOps** | ![Azure DevOps](https://img.shields.io/badge/azure%20devops-%230078D7.svg?style=for-the-badge&logo=azure-devops&logoColor=white) ![SonarQube](https://img.shields.io/badge/SonarQube-black?style=for-the-badge&logo=sonarqube&logoColor=4E9BCD) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) |
-| **📈 Monitoring** | ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=Prometheus&logoColor=white) ![Grafana](https://img.shields.io/badge/grafana-%23F46800.svg?style=for-the-badge&logo=grafana&logoColor=white) ![Dynatrace](https://img.shields.io/badge/Dynatrace-1496FF?style=for-the-badge&logo=dynatrace&logoColor=white) |
-| **🐍 Coding & OS** | ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) |
-
----
-
-### ✍️ Technical Writing
-Check out my latest articles on **Dev.to**:
-
-<a href="https://dev.to/adilansari">
-  <img src="https://media2.dev.to/dynamic/image/quality=100/https://dev-to-uploads.s3.amazonaws.com/uploads/logos/resized_logo_UQww2soKuUsjaOGNB38o.png" alt="Adil's Dev.to" />
+<a href="https://adilansari.dev">
+  <img src="https://capsule-render.vercel.app/api?type=waving&section=header&height=260&color=0:1E3A8A,50:1D4ED8,100:06B6D4&text=Adil%20Ansari&fontColor=FFFFFF&fontSize=50&fontAlign=50&fontAlignY=38&desc=Cloud%20%7C%20DevOps%20%7C%20SRE%20%7C%20AI%20Engineering&descSize=18&descAlign=50&descAlignY=58&animation=fadeIn" width="100%" alt="Adil Ansari - Cloud, DevOps, SRE and AI Engineer"/>
 </a>
 
 ---
 
-### 📊 GitHub Stats
+### Cloud Infrastructure • Platform Engineering • AI/ML Infrastructure
 
-<p align="center">
-  <a href="https://github.com/adilansari488">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=adilansari488&theme=tokyonight&hide_border=true" alt="Streak Stats" />
-  </a>
-</p>
+<a href="https://adilansari.dev"><img src="https://img.shields.io/badge/Portfolio-adilansari.dev-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/adilansari488/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://dev.to/adilansari"><img src="https://img.shields.io/badge/Dev.to-Articles-171717?style=for-the-badge&logo=devdotto&logoColor=white" /></a>
+<a href="mailto:hello@adilansari.dev"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Building+Reliable+Cloud+Infrastructure;Kubernetes+%7C+Terraform+%7C+AWS+%7C+DevOps;Engineering+Scalable+Platform+Solutions;Exploring+AI%2C+MLOps+%26+LLMOps;Automating+Everything+Repeatable" alt="Animated engineering specialties" />
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+I'm **Adil Ansari**, a DevOps, and Cloud-Native Site Reliability Engineer with **5 years of experience** working on cloud infrastructure, Kubernetes platforms, automation, and production systems.
+
+I specialize in building and improving reliable infrastructure, automating deployment workflows, implementing observability, and solving complex infrastructure challenges.
+
+My interests extend beyond traditional DevOps into **Platform Engineering, AI Infrastructure, and LLMOps**, exploring how infrastructure engineering can power the next generation of intelligent applications.
+
+- ☁️ Designing and automating cloud infrastructure across AWS and Azure.
+- ☸️ Working with Kubernetes, container orchestration, and production platforms.
+- 🏗️ Building Infrastructure as Code using Terraform and Ansible.
+- 🚀 Engineering CI/CD pipelines and GitOps deployment workflows.
+- 📊 Improving observability, monitoring, and production reliability.
+- 🤖 Exploring AI infrastructure, MLOps, LLMOps, and model deployment.
+- ✍️ Sharing technical knowledge through [Dev.to](https://dev.to/adilansari).
+
+**Current focus:** Kubernetes, Platform Engineering, Cloud Infrastructure, AI Infrastructure, and SRE.
+
+---
+
+## 🧠 Areas of Engineering
+
+<div align="center">
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### ☁️ Cloud & Infrastructure
+
+AWS, Azure, VPC, EC2, EKS, S3, IAM, Networking, Multi-Region Architecture.
+
+### ☸️ Platform Engineering
+
+Kubernetes, Docker, Helm, Argo CD, Karpenter, KEDA, GitOps, Container Orchestration.
+
+### 🏗️ Infrastructure Automation
+
+Terraform, Ansible, Bash, Python, Infrastructure as Code, Configuration Management.
+
+</td>
+<td width="50%" valign="top">
+
+### 🚀 DevOps & SRE
+
+CI/CD, Azure DevOps, GitHub Actions, Production Reliability, Incident Management, SLOs, SLIs.
+
+### 📊 Observability
+
+Dynatrace, Prometheus, Grafana, Elasticsearch, Fluent Bit, Fluentd, Logging, Monitoring.
+
+### 🤖 AI & MLOps
+
+Machine Learning Pipelines, Model Deployment, Model Serving, LLMOps, AI Infrastructure, Inference Workflows.
+
+</td>
+</tr>
+</table>
+
+</div>
+
+---
+
+## 🤖 AI, MLOps & LLM Engineering
+
+I'm expanding my engineering focus into AI infrastructure and the systems required to deploy, operate, and scale intelligent applications.
+
+My interests include:
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/LLMOps-LLM_Deployment-2563EB?style=for-the-badge" />
+<img src="https://img.shields.io/badge/AI_Infrastructure-Inference-0891B2?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Automation-AI_Agents-059669?style=for-the-badge" />
+
+</div>
+
+| Domain | Areas of Interest |
+|---|---|
+| AI Infrastructure | GPU infrastructure, scalable compute, Kubernetes for AI |
+| Generative AI | LLM integration, AI-powered automation, agentic workflows, Model Deployment |
+| Cloud AI | Cloud-native AI workloads and production infrastructure |
+
+**My perspective:** AI applications need more than models. They need scalable infrastructure, reliable deployment pipelines, monitoring, security, and operational discipline. That's where Cloud, DevOps, and SRE engineering become essential.
+
+---
+
+## 🛠️ Technology Stack
+
+<div align="center">
+
+### Cloud & Infrastructure
+
+<img src="https://skillicons.dev/icons?i=aws,azure,terraform,ansible" alt="AWS Azure Terraform Ansible" />
+
+### Containers & Platform Engineering
+
+<img src="https://skillicons.dev/icons?i=kubernetes,docker,helm,jenkins,githubactions" alt="Kubernetes Docker Helm Jenkins GitHub Actions" />
+
+### Programming & Automation
+
+<img src="https://skillicons.dev/icons?i=python,bash,flask,git,linux" alt="Python Bash Flask Git Linux" />
+
+### Monitoring & Observability
+
+<img src="https://skillicons.dev/icons?i=prometheus,grafana,elasticsearch" alt="Prometheus Grafana Elasticsearch" />
+
+### AI & Machine Learning
+
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,python" alt="PyTorch TensorFlow Python" />
+
+</div>
+
+---
+
+## 🏆 Certifications
+
+<div align="center">
+
+<a href="https://www.credly.com/badges/0b10aa6a-c7b4-4258-aacf-c7d69da736ed/public_url">
+<img src="https://img.shields.io/badge/AWS-Certified_Solutions_Architect_Associate-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS Solutions Architect Associate" />
+</a>
+
+<a href="https://rhtapps.redhat.com/verify?certId=230-271-777">
+<img src="https://img.shields.io/badge/Red_Hat-Certified_System_Administrator_v9-EE0000?style=for-the-badge&logo=redhat&logoColor=white" alt="Red Hat Certified System Administrator" />
+</a>
+
+</div>
+
+---
+
+## ✍️ Technical Writing
+
+I write about practical engineering challenges, cloud technologies, Kubernetes, DevOps, automation, and emerging AI technologies.
+
+<div align="center">
+
+<a href="https://dev.to/adilansari">
+<img src="https://img.shields.io/badge/Read_My_Articles-Dev.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" />
+</a>
+
+<a href="https://adilansari.dev">
+<img src="https://img.shields.io/badge/Explore_My_Website-Portfolio-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img width="80%" src="https://github-readme-streak-stats.herokuapp.com/?user=adilansari488&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
+
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+Interested in Cloud Infrastructure, DevOps, Platform Engineering, SRE, Kubernetes, MLOps, or AI Infrastructure? Let's connect and exchange ideas.
+
+<div align="center">
+
+<a href="https://adilansari.dev">
+<img src="https://img.shields.io/badge/Website-adilansari.dev-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
+
+<a href="https://www.linkedin.com/in/adilansari488/">
+<img src="https://img.shields.io/badge/LinkedIn-Adil_Ansari-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="https://dev.to/adilansari">
+<img src="https://img.shields.io/badge/Dev.to-Adil_Ansari-171717?style=for-the-badge&logo=devdotto&logoColor=white" />
+</a>
+
+<a href="mailto:hello@adilansari.dev">
+<img src="https://img.shields.io/badge/Email-hello%40adilansari.dev-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<br/><br/>
+
+**Building reliable infrastructure. Automating everything repeatable. Exploring what's next with AI.**
+
+</div>
