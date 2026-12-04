@@ -172,7 +172,7 @@ I write about practical engineering challenges, cloud technologies, Kubernetes, 
 </div>
 
 ---
-
+<!--
 ## 📊 GitHub Analytics
 
 <div align="center">
@@ -180,8 +180,7 @@ I write about practical engineering challenges, cloud technologies, Kubernetes, 
 <img width="80%" src="https://github-readme-streak-stats.herokuapp.com/?user=adilansari488&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
 
 </div>
-
----
+-->
 
 ## 🤝 Let's Connect
 
